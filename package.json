@@ -1,0 +1,19 @@
+{
+  "name": "envoy",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon --watch server.ts --exec \"npm run build && node dist/server.js\"",
+    "build": "tsc server.ts --outDir dist"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.10",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "socket.io": "^4.8.1"
+  }
+}
